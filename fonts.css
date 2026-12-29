@@ -1,0 +1,129 @@
+/* schibsted-grotesk-latin-ext-400-normal */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(fonts/schibsted-grotesk-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-024F,U+1E00-1EFF,U+20A0-20C0;
+}/* schibsted-grotesk-latin-400-normal */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(fonts/schibsted-grotesk-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122;
+}/* schibsted-grotesk-latin-ext-600-normal */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(fonts/schibsted-grotesk-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-024F,U+1E00-1EFF,U+20A0-20C0;
+}/* schibsted-grotesk-latin-600-normal */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(fonts/schibsted-grotesk-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122;
+}/* schibsted-grotesk-latin-ext-700-normal */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(fonts/schibsted-grotesk-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-024F,U+1E00-1EFF,U+20A0-20C0;
+}/* schibsted-grotesk-latin-700-normal */
+@font-face {
+  font-family: 'Schibsted Grotesk';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(fonts/schibsted-grotesk-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122;
+}/* atkinson-hyperlegible-latin-ext-400-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-024F,U+1E00-1EFF,U+20A0-20C0;
+}/* atkinson-hyperlegible-latin-400-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122;
+}/* atkinson-hyperlegible-latin-ext-700-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-024F,U+1E00-1EFF,U+20A0-20C0;
+}/* atkinson-hyperlegible-latin-700-normal */
+@font-face {
+  font-family: 'Atkinson Hyperlegible';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122;
+}/* literata-latin-ext-400-normal */
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(fonts/literata-latin-ext-400-normal.woff2) format('woff2');
+  unicode-range: U+0100-024F,U+1E00-1EFF,U+20A0-20C0;
+}/* literata-latin-400-normal */
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(fonts/literata-latin-400-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122;
+}/* literata-latin-ext-600-normal */
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(fonts/literata-latin-ext-600-normal.woff2) format('woff2');
+  unicode-range: U+0100-024F,U+1E00-1EFF,U+20A0-20C0;
+}/* literata-latin-600-normal */
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+  src: url(fonts/literata-latin-600-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122;
+}/* literata-latin-ext-700-normal */
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(fonts/literata-latin-ext-700-normal.woff2) format('woff2');
+  unicode-range: U+0100-024F,U+1E00-1EFF,U+20A0-20C0;
+}/* literata-latin-700-normal */
+@font-face {
+  font-family: 'Literata';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+  src: url(fonts/literata-latin-700-normal.woff2) format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122;
+}
